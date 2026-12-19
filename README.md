@@ -10,6 +10,8 @@ I started [Z08 Studio](https://z08studio.com/) to share the [open-source tools](
 
 - [Ztab](https://chromewebstore.google.com/detail/fakbifeeblnopdhicpmhhmcdhmefphjp) lets me find and move tabs across all my Chrome windows from one sidebar.
 - [zDraft](https://zdraft.app/) is where I write on my Mac when a reply or a prompt outgrows the chat box. I also use it to polish emails and translate messages.
+- [zTodo](https://ztodo.app/) helps me plan my week. When a task spans several days, I can put just the next step on today’s list.
+- [zOrbit](https://github.com/z08-studio/zorbit) is a Mac app switcher I modeled on an old rotary phone. The little landscape in the middle changes with the time of day.
 
 ### Newsletters
 
